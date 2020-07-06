@@ -1,6 +1,6 @@
 # Current status
-* ~~Setup Github repo and Trello board: July 5-6~~
-* HackFS & pygate project kick-off: July 6
+See public [Trello board](https://trello.com/b/WfXEBUiB/hackfs-pygate).
+
 
 # References
 * Getting started with Filecoin: https://www.youtube.com/watch?v=SePJrCLUM0g  
