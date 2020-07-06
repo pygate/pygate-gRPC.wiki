@@ -8,4 +8,9 @@ See public [Trello board](https://trello.com/b/WfXEBUiB/hackfs-pygate).
 * Powergate docs: https://docs.textile.io/powergate/#powergate-apis
 * Python gRPC tutorial: https://grpc.io/docs/languages/python/basics/
 
+# Requirements
+*
+*
+*
+
 
