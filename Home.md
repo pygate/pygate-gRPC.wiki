@@ -20,6 +20,10 @@ See public [Trello board](https://trello.com/b/WfXEBUiB/hackfs-pygate).
 `pow ffs config default`  
 `pow ffs push [CID] -c [custom_cidconfig.json] -o`  
 `pow ffs get [CID]`  
+* basic [wallet functionality](https://docs.textile.io/powergate/cli/pow_wallet/) is also critical to a minimal viable product so we should include:  
+`pow wallet balance`  
+`pow wallet new`  
+`pow wallet switch`
 
 
 
