@@ -9,6 +9,7 @@ See public [Trello board](https://trello.com/b/WfXEBUiB/hackfs-pygate).
 * Python gRPC tutorial: https://grpc.io/docs/languages/python/basics/
 
 # Requirements
+## version 0.1.0
 * recreate the same commands/steps used in Textile's [Powergate tutorial](https://gist.github.com/andrewxhill/b0010d555ca4d79d9d1e78e380ad218e#file-index-md) using the pygate gRPC client library inside a Python script that prints to CLI:  
 `pow help`  
 `pow ffs create`  
